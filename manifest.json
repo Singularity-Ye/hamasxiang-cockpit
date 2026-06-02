@@ -1,0 +1,10 @@
+{
+  "id": "hamasxiang-console",
+  "name": "蛤蟆祥控制台 (Hamasxiang Console)",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "蛤蟆祥智能修仙知识库中央控制台，支持一键云端同步、手动抓取调试、状态监控与日志查看。",
+  "author": "Antigravity",
+  "authorUrl": "https://github.com/GoogleDeepMind",
+  "isDesktopOnly": true
+}
